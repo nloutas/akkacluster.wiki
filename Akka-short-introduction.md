@@ -1,5 +1,3 @@
-# Akka short introduction
-
 ## Actor model based on Reactive principles
  
 - Decoupling: distributed architecture, microservices
